@@ -60,13 +60,19 @@ EXCLUDE_WP_EXTERNAL_LIBS=true
 THEME="default"
 
 # Database Name
-readonly DB_NAME="local"
+#
+# default: "wordpress-reference"
+DB_NAME="local"
 
-# Database User
-readonly MYSQL_USER='root'
+# Database root user
+#
+# Default: "root"
+MYSQL_USER='root'
 
-# Database Password
-readonly MYSQL_PASSWORD='root'
+# Database root password
+#
+# Default: "root"
+MYSQL_PASSWORD='root'
 ```
 6 - Right click your site in the app and click "Open Site SSH"
 

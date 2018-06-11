@@ -1,4 +1,4 @@
-You can use this script with the Local by Flywheel app.
+You can also use this script with the Local by Flywheel app.
 
 ## # Installation
 1 - Create a new site `wp-reference.test`.
